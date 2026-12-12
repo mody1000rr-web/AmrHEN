@@ -20,7 +20,7 @@ along with this program; see the file COPYING. If not, see
 
 #include <sys/stat.h>
 
-#define NAME "nexHEN"
+#define NAME "AmrHEN"
 
 #ifdef __ORBIS__
 
